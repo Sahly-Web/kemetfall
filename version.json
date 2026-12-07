@@ -2,7 +2,7 @@
   "versionCode": 94,
   "versionName": "1.92",
   "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.92/kemetfall.apk",
-  "sizeBytes": 40061145,
+  "sizeBytes": 40065241,
   "sha256": "a5f9c660209115fc5b3174d903413a64ca02c49bd49e7149ffa862a3e2bcfea8",
   "notes": "A goal chip now sits under the health bar during a run and tracks the nearest open goal: kill 500 zombies, reach wave 10, unlock a second hero. The counter moves live as you play.",
   "notesAr": "شريط هدف بقى تحت شريط الصحة جوه الجولة وبيتابع أقرب هدف: اقتل 500 زومبي، اوصل للموجة 10، افتح بطل تاني. والعداد بيزيد وانت بتلعب."
