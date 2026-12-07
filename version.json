@@ -1,9 +1,9 @@
 {
-  "versionCode": 93,
-  "versionName": "1.91",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.91/kemetfall.apk",
+  "versionCode": 94,
+  "versionName": "1.92",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.92/kemetfall.apk",
   "sizeBytes": 40061145,
-  "sha256": "765048c9f155cd87394d2f2fba55468648171f9be00deb2a1ec09e6a533fdf94",
-  "notes": "The three upgrade cards after each wave now come from different build families (crowd control, raw damage, survival, speed and flow), each one labelled, so the pick changes how the run plays instead of just adding a number.",
-  "notesAr": "الـ 3 اختيارات بعد كل موجة بقت من عائلات مختلفة (تحكم في الزحمة، ضرر مباشر، استمرارية، سرعة وإيقاع) وكل كارت مكتوب عليه عائلته، فاختيارك بيغير طريقة لعبك مش بيزود رقم بس."
+  "sha256": "a5f9c660209115fc5b3174d903413a64ca02c49bd49e7149ffa862a3e2bcfea8",
+  "notes": "A goal chip now sits under the health bar during a run and tracks the nearest open goal: kill 500 zombies, reach wave 10, unlock a second hero. The counter moves live as you play.",
+  "notesAr": "شريط هدف بقى تحت شريط الصحة جوه الجولة وبيتابع أقرب هدف: اقتل 500 زومبي، اوصل للموجة 10، افتح بطل تاني. والعداد بيزيد وانت بتلعب."
 }
