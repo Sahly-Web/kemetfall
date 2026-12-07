@@ -1,9 +1,9 @@
 {
-  "versionCode": 87,
-  "versionName": "1.85",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.85/kemetfall.apk",
-  "sizeBytes": 40057049,
-  "sha256": "09ce1d88c568ce7425a209a00c66204784ce15ff4a3ccc8d78a8c7d2e7cc2f4b",
-  "notes": "A memory readout you can open in Settings, and if the game view ever stops the game now restarts itself and comes back to the screen you were on instead of closing.",
-  "notesAr": "بقى فيه قراءة للذاكرة تشوفها في الإعدادات، ولو شاشة اللعبة وقفت، اللعبة بترجع تفتح لوحدها على نفس الشاشة اللي كنت فيها بدل ما تقفل."
+  "versionCode": 88,
+  "versionName": "1.86",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.86/kemetfall.apk",
+  "sizeBytes": 40061145,
+  "sha256": "0b922745a8310b5d715e596b87f71cc0fb26fb1a72f377c561f29ff3eb23478e",
+  "notes": "Copies your saved progress into the app's own storage, so the next update cannot lose it. Nothing you see changes.",
+  "notesAr": "اللعبة بتحفظ نسخة من تقدّمك جوه التطبيق نفسه، عشان التحديث اللي بعده ما يضيّعوش. مفيش أي حاجة ظاهرة اتغيرت."
 }
