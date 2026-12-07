@@ -1,9 +1,9 @@
 {
-  "versionCode": 88,
-  "versionName": "1.86",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.86/kemetfall.apk",
+  "versionCode": 89,
+  "versionName": "1.87",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.87/kemetfall.apk",
   "sizeBytes": 40061145,
-  "sha256": "0b922745a8310b5d715e596b87f71cc0fb26fb1a72f377c561f29ff3eb23478e",
-  "notes": "Copies your saved progress into the app's own storage, so the next update cannot lose it. Nothing you see changes.",
-  "notesAr": "اللعبة بتحفظ نسخة من تقدّمك جوه التطبيق نفسه، عشان التحديث اللي بعده ما يضيّعوش. مفيش أي حاجة ظاهرة اتغيرت."
+  "sha256": "727b9f2fb8c18900408050d8044c27cfa78decfd7127149133d9f273ce1ff1cb",
+  "notes": "Stability batch: the arena now frees its memory when you change zones, the game pauses and saves cleanly in the background, results are saved locally first and sent in a rate-limited queue, crash and funnel tracking now records what actually happens, and the leaderboard posts your real best wave instead of 0 and shows a clear no-ranks-yet state.",
+  "notesAr": "باتش الاستقرار: الساحة بقت تفرّغ الميموري لما تتنقل بين الزونات، واللعبة بتوقف وتحفظ صح لما تروح في الخلفية، والنتايج بتتحفظ محلياً الأول وبتتبعت في طابور محدود، وبقى فيه تتبع للكراش، والليدربورد بقى يعرض أفضل موجة حقيقية بدل صفر، ولو مفيش نتايج بيقول كده بوضوح."
 }
