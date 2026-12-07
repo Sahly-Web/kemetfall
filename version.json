@@ -4,6 +4,6 @@
   "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.90/kemetfall.apk",
   "sizeBytes": 40061145,
   "sha256": "dabb4d690b32b4469c3a602d04b4b331050879ff79d9a67927f142f66998dae4",
-  "notes": "Stability batch: the arena now frees its memory when you change zones, the game pauses and saves cleanly in the background, results are saved locally first and sent in a rate-limited queue, crash and funnel tracking now records what actually happens, and the leaderboard posts your real best wave instead of 0 and shows a clear no-ranks-yet state.",
-  "notesAr": "باتش الاستقرار: الساحة بقت تفرّغ الميموري لما تتنقل بين الزونات، واللعبة بتوقف وتحفظ صح لما تروح في الخلفية، والنتايج بتتحفظ محلياً الأول وبتتبعت في طابور محدود، وبقى فيه تتبع للكراش، والليدربورد بقى يعرض أفضل موجة حقيقية بدل صفر، ولو مفيش نتايج بيقول كده بوضوح."
+  "notes": "Hero cards now show DMG, RANGE and SPEED, so two heroes can be compared at a glance. The first upgrade card was measured on the packaged build and already lands during wave 1, well inside the first 90 seconds.",
+  "notesAr": "كروت الأبطال بقت توضح الضرب والمدى والسرعة عشان تقارن بين أبطال بنطرة واحدة. وأول كرت ترقية اتقاس على البناء المعبأ وبيجي جوه الموجة الأولى، جوه الـ 90 ثانية."
 }
