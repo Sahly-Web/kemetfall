@@ -1,9 +1,9 @@
 {
-  "versionCode": 99,
-  "versionName": "1.97",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.97/kemetfall.apk",
+  "versionCode": 100,
+  "versionName": "1.98",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.98/kemetfall.apk",
   "sizeBytes": 40065241,
-  "sha256": "078546aea90acbb00be23d2c175ce79738c8081720866c7567dbbb155e9194ca",
-  "notes": "A landed melee hit now freezes the world for a fraction of a second, so the swing feels like it connected instead of passing through.",
-  "notesAr": "\\u0644\\u0645\\u0627 \\u0636\\u0631\\u0628\\u062a\\u0643 \\u062a\\u0648\\u0635\\u0644\\u060c \\u0627\\u0644\\u062f\\u0646\\u064a\\u0627 \\u0628\\u062a\\u062a\\u062c\\u0645\\u062f \\u0644\\u062c\\u0632\\u0621 \\u0645\\u0646 \\u0627\\u0644\\u062b\\u0627\\u0646\\u064a\\u0629\\u060c \\u0641\\u062a\\u062d\\u0633 \\u0625\\u0646 \\u0627\\u0644\\u0636\\u0631\\u0628\\u0629 \\u0648\\u0635\\u0644\\u062a \\u0641\\u0639\\u0644\\u0627\\u064b."
+  "sha256": "466f67a83d6812d9140c3f20db33c2e67787a12f9659dfeeb4461e3e90326073",
+  "notes": "There is now a WHAT'S NEW panel on the menu. It shows the build you are on and what changed in it, so you never have to guess which version you installed.",
+  "notesAr": "بقى فيه زرار «إيه الجديد» في القائمة، بيعرض النسخة اللي انت عليها وإيه اللي اتغير فيها، فمش هتحتاج تخمّن انت على أنهي نسخة."
 }
