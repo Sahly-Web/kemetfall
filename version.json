@@ -1,9 +1,9 @@
 {
-  "versionCode": 92,
-  "versionName": "1.90",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.90/kemetfall.apk",
+  "versionCode": 93,
+  "versionName": "1.91",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.91/kemetfall.apk",
   "sizeBytes": 40061145,
-  "sha256": "dabb4d690b32b4469c3a602d04b4b331050879ff79d9a67927f142f66998dae4",
-  "notes": "Hero cards now show DMG, RANGE and SPEED, so two heroes can be compared at a glance. The first upgrade card was measured on the packaged build and already lands during wave 1, well inside the first 90 seconds.",
-  "notesAr": "كروت الأبطال بقت توضح الضرب والمدى والسرعة عشان تقارن بين أبطال بنطرة واحدة. وأول كرت ترقية اتقاس على البناء المعبأ وبيجي جوه الموجة الأولى، جوه الـ 90 ثانية."
+  "sha256": "765048c9f155cd87394d2f2fba55468648171f9be00deb2a1ec09e6a533fdf94",
+  "notes": "The three upgrade cards after each wave now come from different build families (crowd control, raw damage, survival, speed and flow), each one labelled, so the pick changes how the run plays instead of just adding a number.",
+  "notesAr": "الـ 3 اختيارات بعد كل موجة بقت من عائلات مختلفة (تحكم في الزحمة، ضرر مباشر، استمرارية، سرعة وإيقاع) وكل كارت مكتوب عليه عائلته، فاختيارك بيغير طريقة لعبك مش بيزود رقم بس."
 }
