@@ -1,9 +1,9 @@
 {
-  "versionCode": 102,
-  "versionName": "2.00",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v2.00/kemetfall.apk",
+  "versionCode": 103,
+  "versionName": "2.01",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v2.01/kemetfall.apk",
   "sizeBytes": 40065241,
-  "sha256": "12eb92fe80498e1cf58c399f2245454675af796c12e3caed3b2e0283893e8e51",
-  "notes": "Spacing and right-to-left pass: the version chip and the sign-in chip no longer sit on top of the title or the PLAY button, Arabic screens line their text up correctly, and the hero panel's action button stays reachable when the Arabic text is taller than the screen.",
-  "notesAr": "مسافات مضبوطة: زرار النسخة وزرار تسجيل الدخول مش بقوا فوق العنوان ولا فوق زرار اللعب، والنصوص العربي بقت متظبطة في مكانها، وزرار البطل بيفضل توصل له لما الكلام العربي يطول عن الشاشة."
+  "sha256": "2c68bf8779657ec2841bd32937234297dcc701e277b586d00e58a6fc97f904f9",
+  "notes": "The memory readout that appeared in Settings for 25 seconds is gone. Nothing else changed from v2.00.",
+  "notesAr": "شريط الميموري اللي كان بيظهر في الإعدادات ٢٥ ثانية اتشال. مفيش حاجة تانية اتغيرت عن v2.00."
 }
