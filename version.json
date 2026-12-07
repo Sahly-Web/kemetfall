@@ -1,9 +1,9 @@
 {
-  "versionCode": 100,
-  "versionName": "1.98",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.98/kemetfall.apk",
+  "versionCode": 101,
+  "versionName": "1.99",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.99/kemetfall.apk",
   "sizeBytes": 40065241,
-  "sha256": "466f67a83d6812d9140c3f20db33c2e67787a12f9659dfeeb4461e3e90326073",
-  "notes": "There is now a WHAT'S NEW panel on the menu. It shows the build you are on and what changed in it, so you never have to guess which version you installed.",
-  "notesAr": "بقى فيه زرار «إيه الجديد» في القائمة، بيعرض النسخة اللي انت عليها وإيه اللي اتغير فيها، فمش هتحتاج تخمّن انت على أنهي نسخة."
+  "sha256": "7e5ac6712e2e0271ee59979b5d861cfa50a93b50d16ffee4ddc580abfb082c7e",
+  "notes": "The leaderboard now shows how far you are from the rank above you: it names the next player and how many waves you need to pass them.",
+  "notesAr": "الليدربورد بقى بيقولك انت بعيد قد إيه عن اللي قبلك: اسم اللاعب اللي بعده وكام موجة محتاج تعديه."
 }
