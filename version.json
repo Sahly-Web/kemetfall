@@ -1,1 +1,9 @@
-{"versionCode":76,"versionName":"1.74","apkUrl":"https://github.com/Sahly-Web/kemetfall/releases/download/v1.74/kemetfall.apk","sizeBytes":26093785,"sha256":"dec5d11b2055e0694cc55bce36e098251419c9bb8555212ef6850d30ca714c71","notes":"Fixes the crash on launch. Sounds now load when they play instead of all at boot, so the game starts about three times faster and no longer runs out of memory. If it ever crashes again, a thin red bar at the top shows the reason.","notesAr":"إصلاح مشكلة إن اللعبة كانت بتقفل لوحدها. الأصوات بقت تتحمّل وقت ما تتشغّل مش كلها في الأول، فاللعبة بتفتح أسرع تلات مرات ومش بتقع من الذاكرة. ولو حصل خطأ تاني، شريط أحمر رفيع فوق هيقول السبب."}
+{
+  "versionCode": 84,
+  "versionName": "1.82",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.82/kemetfall.apk",
+  "sizeBytes": 40057049,
+  "sha256": "26d61fba2f2e5ef74b29c4d3579d01cee81eb71a856bf98ed8c65a09e79f3185",
+  "notes": "Launch fixed: the game no longer calls Google sign-in while starting up, and the lobby no longer decodes all of its artwork at once. Sign-in now happens quietly in the background, and the game keeps running as a guest if it fails.",
+  "notesAr": "الفتح اتصلح: اللعبة بقت تفتح من غير ما تنادي تسجيل الدخول، واللوبي بقى يحمّل صوره واحدة واحدة. تسجيل الدخول بقى بيحصل في الخلفية بهدوء، ولو فشل اللعبة بتكمل كضيف."
+}
