@@ -1,9 +1,9 @@
 {
-  "versionCode": 85,
-  "versionName": "1.83",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.83/kemetfall.apk",
+  "versionCode": 86,
+  "versionName": "1.84",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.84/kemetfall.apk",
   "sizeBytes": 40057049,
-  "sha256": "4359b15e69bdf5ceb937d304990614054c2a335bd5d50ed257eb3765e38c90ed",
-  "notes": "Crash fixed: the game no longer decodes every sound and every music track at once when you first touch the screen. Music and sounds now load only when they are needed, which removes the memory spike that closed the game right before a run.",
-  "notesAr": "القفلة اتصلحت: اللعبة بقت ما تفكّش كل الأصوات والموسيقى مرة واحدة أول ما تلمس الشاشة. الموسيقى والأصوات بقت تتحمّل وقت الحاجة بس، وده اللي كان بيخلّي الذاكرة تعلى واللعبة تقفل قبل ما تبدأ."
+  "sha256": "e2e14b93152c808d02dfdd481173ebbbde4f25e66443ac2cae9a0beb1913cf76",
+  "notes": "Two memory spikes fixed: the game no longer decodes every sound and every music track when you first touch the screen, and the heroes screen no longer builds all twenty hero models at once. Either one could close the game.",
+  "notesAr": "حاجتين كانوا بيعلّوا الذاكرة وبيقفلوا اللعبة واتصلحوا: اللعبة بقت ما تفكّش كل الأصوات والموسيقى مرة واحدة أول ما تلمس الشاشة، وشاشة الأبطال بقت ما تبنيش العشرين موديل مرة واحدة."
 }
