@@ -1,9 +1,9 @@
 {
-  "versionCode": 101,
-  "versionName": "1.99",
-  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v1.99/kemetfall.apk",
+  "versionCode": 102,
+  "versionName": "2.00",
+  "apkUrl": "https://github.com/Sahly-Web/kemetfall/releases/download/v2.00/kemetfall.apk",
   "sizeBytes": 40065241,
-  "sha256": "7e5ac6712e2e0271ee59979b5d861cfa50a93b50d16ffee4ddc580abfb082c7e",
-  "notes": "The leaderboard now shows how far you are from the rank above you: it names the next player and how many waves you need to pass them.",
-  "notesAr": "الليدربورد بقى بيقولك انت بعيد قد إيه عن اللي قبلك: اسم اللاعب اللي بعده وكام موجة محتاج تعديه."
+  "sha256": "12eb92fe80498e1cf58c399f2245454675af796c12e3caed3b2e0283893e8e51",
+  "notes": "Spacing and right-to-left pass: the version chip and the sign-in chip no longer sit on top of the title or the PLAY button, Arabic screens line their text up correctly, and the hero panel's action button stays reachable when the Arabic text is taller than the screen.",
+  "notesAr": "مسافات مضبوطة: زرار النسخة وزرار تسجيل الدخول مش بقوا فوق العنوان ولا فوق زرار اللعب، والنصوص العربي بقت متظبطة في مكانها، وزرار البطل بيفضل توصل له لما الكلام العربي يطول عن الشاشة."
 }
