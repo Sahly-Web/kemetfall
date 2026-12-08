@@ -159,7 +159,8 @@ body.ar [data-en],body:not(.ar) [data-ar]{display:none}
     }catch(e){}
   }
   try{
-    fetch("version.json",{cache:"no-store"}).then(function(r){return r.json()}).then(paint).catch(function(){});
+    function blank(){var n=document.querySelectorAll("[data-apk]");for(var i=0;i<n.length;i++){var el=n[i],ar=el.getAttribute("data-apk")==="ar",free=el.getAttribute("data-free")==="1";el.textContent=(ar?"ملف APK":"APK")+(free?(ar?" · مجانًا":" · Free"):"");}}
+    fetch("version.json",{cache:"no-store"}).then(function(r){return r.json()}).then(paint).catch(blank);
   }catch(e){}
 })();
 </script>
